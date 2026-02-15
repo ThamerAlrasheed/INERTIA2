@@ -1,0 +1,155 @@
+Below are clean, enterprise-style descriptions you can use in your website for each sub-page/section. They are written using BCM language (aligned with ISO 22301), and work perfectly for dashboards, tabs, or page headers.
+
+I’ll cover:
+
+BCP (Business Continuity Plan Overview)
+
+BIA (Business Impact Analysis)
+
+Drills & Exercises
+
+Contact Directory
+
+Dependencies (Internal & External)
+
+Each description explains:
+➡️ what the section is,
+➡️ what users do there,
+➡️ how it relates to the rest of the system.
+
+🟦 BCP — Business Continuity Plan Overview
+
+Description:
+The Business Continuity Plan defines how the business unit will maintain and restore its critical operations during a disruption. This section provides a complete view of the unit’s continuity strategy, including scope, ownership, roles and responsibilities, and the current readiness status. The plan consolidates all supporting elements—impact assessment, recovery procedures, essential contacts, vital records, dependencies, and communication workflows—into one structured view for review and approval.
+
+Purpose:
+
+Establishes the operational scope of continuity planning
+
+Defines key stakeholders and the recovery chain of command
+
+Summarizes readiness posture and risks
+
+Forms the foundation for operational resilience
+
+Used by: BCM Champion + Officer (review & approval)
+
+🟦 BIA — Business Impact Analysis
+
+Description:
+The Business Impact Analysis evaluates each critical business process to understand how a disruption would affect operations. It identifies process owners, the impact of downtime, required resources, and acceptable recovery timeframes. Through BIA, the organization defines RTO (Recovery Time Objective) and RPO (Recovery Point Objective), classifies process criticality, and documents interim workarounds.
+
+Purpose:
+
+Prioritizes business processes based on criticality
+
+Defines the acceptable maximum downtime (RTO)
+
+Defines the acceptable data loss window (RPO)
+
+Identifies technology, people, and supplier dependencies
+
+Establishes documented continuity strategies
+
+Used by: BCM Champion, with AI assistant guidance for gaps
+
+🟦 Drills & Exercises
+
+Description:
+Drills simulate real disruption scenarios to validate recovery procedures and confirm operational readiness. This section tracks scheduled and completed continuity exercises, captures pre-exercise assumptions, and documents post-exercise outcomes and lessons learned. Drills are used to continuously improve the BCP through measurable testing rather than theoretical planning.
+
+Purpose:
+
+Test readiness of recovery procedures
+
+Validate escalation flows and communication speed
+
+Identify operational weaknesses before real incidents
+
+Provide evidence of BCM maturity and compliance
+
+Produce improvement actions for the BCP
+
+Used by: BCM Champion and Officer for reporting
+
+🟦 Contact Directory
+
+Description:
+The Contact Directory contains all internal and external parties required during a disruption. It includes escalation contacts, team members, vendor support lines, and key stakeholders across the organization. The directory ensures the recovery team can reach the right person immediately, without delays or searching through documents.
+
+Categories:
+
+Internal Contacts: unit leaders, IT support, HR, facilities
+
+External Contacts: cloud providers, vendors, service partners, regulators
+
+Purpose:
+
+One source of truth for urgent communication
+
+Enables faster escalation and decision-making
+
+Provides direct access to key suppliers supporting continuity
+
+Used by: Recovery team during incidents
+
+🟦 Dependencies
+
+Description:
+Dependencies represent the systems, resources, and external services required for each critical business process to operate. Dependency mapping ensures continuity strategies include all upstream and downstream elements that influence recovery time. Dependencies are identified during BIA and validated during drills.
+
+Dependencies are split into two types:
+
+1. Internal Dependencies
+
+These are resources controlled by the organization.
+Examples include:
+
+Core business systems (CRM, ERP, Billing)
+
+Network and infrastructure
+
+Identity and access management
+
+Data repositories and backups
+
+Human resources and skill availability
+
+Physical work locations
+
+Internal operational tools
+
+Internal dependencies reflect what the company can directly manage or restore during a disruption.
+
+2. External Dependencies
+
+These are resources owned or delivered by third parties.
+Examples include:
+
+Cloud service providers
+
+Payment gateways
+
+Telecom providers
+
+Vendor systems and APIs
+
+Transportation partners
+
+External databases
+
+Regulatory systems
+
+External dependencies reflect what requires vendor coordination, and therefore must include SLA expectations, escalation contacts, and alternate workarounds.
+
+Purpose:
+
+Makes hidden operational risks visible
+
+Aligns RTO/RPO with real capabilities
+
+Ensures vendor SLAs support business needs
+
+Improves recovery strategy quality
+
+Used by: BCM Champion + Officer for SLA evaluation
